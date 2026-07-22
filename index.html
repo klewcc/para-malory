@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Una carta especial para Malory."
+  >
+
+  <title>Para Malory 💙</title>
+
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💙%3C/text%3E%3C/svg%3E"
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Allura&family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@0,500;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <!-- Brillo que sigue el cursor -->
+  <div class="brillo-cursor" id="brillo-cursor" aria-hidden="true"></div>
+
+  <!-- Fondo animado -->
+  <div class="ambiente" id="ambiente" aria-hidden="true">
+    <div class="luz luz-uno"></div>
+    <div class="luz luz-dos"></div>
+    <div class="luz luz-tres"></div>
+
+    <span class="estrella estrella-uno">✦</span>
+    <span class="estrella estrella-dos">✦</span>
+    <span class="estrella estrella-tres">✦</span>
+    <span class="estrella estrella-cuatro">✦</span>
+    <span class="estrella estrella-cinco">✦</span>
+  </div>
+
+  <!-- Introduccion con sobre -->
+  <section class="pantalla-inicial" id="pantalla-inicial">
+    <button
+      class="abrir-carta"
+      id="abrir-carta"
+      type="button"
+      aria-label="Abrir carta para Malory"
+    >
+      <p class="texto-apertura">Tengo algo que decirte, Malory</p>
+
+      <div class="sobre">
+        <div class="nota-sobre">
+          <span>Para Malory</span>
+          <strong>♥</strong>
+        </div>
+
+        <div class="cuerpo-sobre"></div>
+        <div class="solapa"></div>
+        <div class="sello-sobre">♥</div>
+      </div>
+
+      <span class="indicacion">Toca para abrir</span>
+    </button>
+  </section>
+
+  <!-- Carta principal -->
+  <main class="pagina">
+    <div class="carta-flotante">
+      <article class="carta" id="carta">
+        <div class="borde-interior" aria-hidden="true"></div>
+
+        <div class="contenido" id="contenido-protegido">
+          <div class="sello" id="sello" aria-hidden="true">
+            <span>♥</span>
+          </div>
+
+          <h1 id="titulo-principal">
+            <span class="nombre">Malory,</span>
+            <span class="pregunta">¿me perdonas?</span>
+          </h1>
+
+          <div class="adorno" aria-hidden="true">
+            <span></span>
+            <i>♥</i>
+            <span></span>
+          </div>
+
+          <p class="mensaje" id="mensaje-disculpa">
+            Sé que cometí un error y que pude hacerte sentir mal.
+            No quiero justificarme. Solo quiero pedirte perdón de
+            corazón y demostrarte, con acciones, que puedo hacerlo mejor.
+          </p>
+
+          <p class="frase-final" id="frase-final" aria-hidden="true">
+            De verdad eres muy importante para mí.
+          </p>
+        </div>
+
+        <div class="zona-botones" id="zona-botones">
+          <button class="boton boton-si" id="boton-si" type="button">
+            Sí, te perdono
+            <span aria-hidden="true">💙</span>
+          </button>
+
+          <button class="boton boton-no" id="boton-no" type="button">
+            No
+          </button>
+        </div>
+
+        <footer class="pie-carta">
+          <p class="firma" id="firma">Con mucho cariño.</p>
+        </footer>
+      </article>
+    </div>
+  </main>
+
+  <!-- Celebracion -->
+  <div
+    class="celebracion"
+    id="celebracion"
+    aria-hidden="true"
+  ></div>
+
+  <!-- Corazon dibujado con particulas -->
+  <div
+    class="corazon-particulas"
+    id="corazon-particulas"
+    aria-hidden="true"
+  ></div>
+</body>
+</html>
